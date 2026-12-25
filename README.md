@@ -18,7 +18,7 @@ I work in cybersecurity in the financial services industry, with a background in
 A chatbot for a fictional company that answers only from documents the signed-in user is allowed to read. I'll build it, attack it with prompt injection and data leak attempts, fix what fails, and publish the before and after results.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Employee] --> B[Entra ID sign-in]
     B --> C[AI chatbot]
     C --> D{Allowed to read it?}
