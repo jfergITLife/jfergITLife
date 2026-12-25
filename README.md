@@ -54,5 +54,5 @@ flowchart TD
 ## 🎓 Education and service
 
 - **M.S. in Cybersecurity Engineering**, University of San Diego (in progress)
-- **Bachelor of Arts**
+- **Bachelor of Arts in Business Administration**
 - **U.S. Navy**, 7 years
